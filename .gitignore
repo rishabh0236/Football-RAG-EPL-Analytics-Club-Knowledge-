@@ -1,0 +1,41 @@
+# Python cache/bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment/config secrets
+.env
+.env.*
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local PowerShell cache folder seen in this project
+Microsoft/
+
+# Build/test artifacts
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local vector DB and generated data artifacts
+vector_db/
+data/raw/
+data/cleaned/
+data/processed/
+team_documents.json
+team_chunks.json
+
+# Logs
+*.log
